@@ -1,0 +1,9 @@
+1. ¿Qué se define como memoria estática? La memoria estática es el espacio de memoria asignado para las variables antes de que se ejecute el programa. Este espacio permanece constante durante la ejecución.
+
+2. ¿Qué se define como memoria dinámica? La memoria dinámica es el espacio que se asigna durante el tiempo de ejecución, donde se guarda y libera memoria. 
+
+3. ¿Qué es una variable de tipo puntero? Es una variable usada para almacenar una dirección de memoria dinámica, donde se guardará el valor a usar.
+
+4. ¿Qué hace la operación "NEW" aplicada en una variable del tipo puntero? La operación new se utiliza para reservar una dirección en memoria dinámica libre para poder asignar contenidos.
+
+5. ¿Qué hace la operación "DISPOSE" aplicada en una variable del tipo puntero? La operación dispose libera la memoria dinámica reservada previamente y el puntero queda sin dirección. 
